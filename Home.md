@@ -1,1 +1,4 @@
-Welcome to the Amazonia!
+Welcome to the Amazonia wiki!
+
+Amazonia Design Document
+----------------------------
