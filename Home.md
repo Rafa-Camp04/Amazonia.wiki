@@ -2,4 +2,4 @@ Welcome to the Amazonia wiki!
 
 Amazonia Design Document
 ================================
-[Feature List](https://github.com/Rafa-Camp04/Amazonia/wiki/Feature-List)
+*[Feature List](https://github.com/Rafa-Camp04/Amazonia/wiki/Feature-List)
