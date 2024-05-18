@@ -40,6 +40,7 @@ Schema
 * index on ```price, unique: true```
 * ```belongs_to :seller```
 * ```belongs_to :cart```
+* ```has_many :reviews```
 
 ```reviews```
 ----------------
