@@ -4,50 +4,77 @@ Sample State
 ``` 
 {
   entities: {
-    reviews: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "user123",
+        email: "user123@example.com",
+        password_digest: "hashedpassword123",
+        session_token: "sessiontoken123",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "another_user",
+        email: "another_user@example.com",
+        password_digest: "hashedpassword456",
+        session_token: "sessiontoken456",
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        imgUrl: null       
+    products: {
+      1: {
+        id: 1,
+        name: "Product A",
+        price: 19.99,
+        quantity: 10,
+        image_url: "https://example.com/product_a.jpg",
+        seller_id: 1,
+        cart_id: 1,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        name: "Product B",
+        price: 29.99,
+        quantity: 5,
+        image_url: "https://example.com/product_b.jpg",
+        seller_id: 2,
+        cart_id: 1,
       }
     },
-    likes: {
-        1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
-        }
+    reviews: {
+      1: {
+        id: 1,
+        title: "Great product",
+        body: "I love this product, it's amazing!",
+        rating: 5,
+        product_id: 1,
+        buyer_id: 2,
+      },
+      2: {
+        id: 2,
+        title: "Could be better",
+        body: "Product B didn't meet my expectations.",
+        rating: 3,
+        product_id: 2,
+        buyer_id: 1,
+      }
+    },
+    cart: {
+      1: {
+        id: 1,
+        customer_id: 1,
+      }
     }
- },
+  },
   ui: {
-    loading: true/false,
-    modal: true/false
+    loading: false,
+    modal: false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: [],
+    productForm: [],
+    reviewForm: []
   },
-  session: { currentUserId: 25 }
-}
+  session: {
+    currentUserId: 1
+  }
+};
