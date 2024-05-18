@@ -33,6 +33,8 @@ Schema
 | ```image_url``` | varchar(max) | not null                  |
 | ```seller_id``` | id           | not null, indexed, unique |
 | ```cart_id```   | integer      | not null, indexed, unique |
+| ```created_at```| datetime     | not null                  |
+| ```updated_at```| datetime     | not null                  |
 
 * ```seller_id``` references ```users```
 * ```cart_id``` references ```cart```
@@ -53,6 +55,8 @@ Schema
 | ```rating```     | integer   | not null, indexed         |
 | ```product_id``` | integer   | not null, indexed, unique |
 | ```buyer_id```   | integer   | not null, indexed, unique |
+| ```created_at``` | datetime  | not null                  |
+| ```updated_at``` | datetime  | not null                  |
 
 
 * ```product_id``` references ```products```
@@ -69,6 +73,8 @@ Schema
 |-------------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
 | ```customer_id``` | string    | indexed, unique       |
+| ```created_at```  | datetime  | not null              |
+| ```updated_at```  | datetime  | not null              |
 
 * ```customer_id``` references ```users```
 * index on ```customer_id, unique: true```
