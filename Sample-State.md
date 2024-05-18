@@ -8,16 +8,10 @@ Sample State
       1: {
         id: 1,
         username: "user123",
-        email: "user123@example.com",
-        password_digest: "hashedpassword123",
-        session_token: "sessiontoken123",
       },
       2: {
         id: 2,
         username: "another_user",
-        email: "another_user@example.com",
-        password_digest: "hashedpassword456",
-        session_token: "sessiontoken456",
       }
     },
     products: {
