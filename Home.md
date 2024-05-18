@@ -4,3 +4,4 @@ Amazonia Design Document
 ================================
 * [Feature List](https://github.com/Rafa-Camp04/Amazonia/wiki/Feature-List)
 * [Schema](https://github.com/Rafa-Camp04/Amazonia/wiki/Schema)
+* [Sample State](https://github.com/Rafa-Camp04/Amazonia/wiki/Sample-State)
