@@ -29,5 +29,7 @@ API Endpoints
 + `PATCH /api/review/:id` - edit a review
 + `DELETE /api/review/:id` - deletes a review
 
+### `cart`
++ `GET /api/cart` - redirects to the cart page
 
 
