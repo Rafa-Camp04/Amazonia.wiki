@@ -10,7 +10,7 @@ API Endpoints
 
 ### `users`
 + `GET /api/users` - 
-+ `POST /api/users` -
++ `POST /api/users` - sign up
 
 ### `session`
 + `GET /api/session` - restore session
