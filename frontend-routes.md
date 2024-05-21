@@ -14,5 +14,16 @@ Frontend Routes
   - `ProductsIndex`
     - `ProductsIndexItem`
 
-+ `/product_id/reviews`
-  * `ReviewsIndex`
++ `/productId/reviews`
+  - `ReviewsIndex`
+
++ `/products/new`
+  - `ProductForm`
+
++ `/products/:productId`
+  - `ProductShow`
+
++ `/products/:productId/edit`
+  - `ProductForm`
+
+
