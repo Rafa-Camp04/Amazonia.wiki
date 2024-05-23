@@ -8,13 +8,7 @@ Frontend Routes
 + `/home`
   - `ProductsIndex`
 + `/cart`
-  - `ProductsIndex`
-    - `ProductsIndexItem`
-+ `/productId/reviews`
-  - `ReviewsIndex`
-+ `/products/new`
-  - `ProductForm`
+  - `CartProductsIndex`
+    - `CartProductsIndexItem`
 + `/products/:productId`
   - `ProductShow`
-+ `/products/:productId/edit`
-  - `ProductForm`
