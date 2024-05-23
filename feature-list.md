@@ -9,7 +9,7 @@ Amazonia, an Amazon clone, is an online store where users can post items for sal
 * Implement user authentication to allow users to sign up and log in.
 
 ### 3. Product Listings (3 days).
-* It displays product details like name, price, image, and description.
+* Display product details like name, price, image, and description on the product index and show pages.
 
 ### 4. Shopping Cart (2 days)
 * Allows customers to add, view, and manage products they intend to buy.
