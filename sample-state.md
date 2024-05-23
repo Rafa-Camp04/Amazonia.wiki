@@ -20,18 +20,16 @@ Sample State
         name: "Product A",
         price: 19.99,
         quantity: 10,
-        imageUrl: "https://example.com/product_a.jpg",
+        description: 'product A description',
         sellerId: 1,
-        cartId: null,
       },
       2: {
         id: 2,
         name: "Product B",
         price: 29.99,
         quantity: 5,
-        imageUrl: "https://example.com/product_b.jpg",
+        description: 'product A description',
         sellerId: 2,
-        cartId: 1,
       }
     },
     reviews: {
@@ -41,7 +39,7 @@ Sample State
         body: "I love this product, it's amazing!",
         rating: 5,
         productId: 1,
-        buyerId: 2,
+        userId: 2,
       },
       2: {
         id: 2,
@@ -49,13 +47,14 @@ Sample State
         body: "Product B didn't meet my expectations.",
         rating: 3,
         productId: 2,
-        buyerId: 1,
+        userId: 1,
       }
     },
-    cart: {
+    cart_items: {
       1: {
         id: 1,
         customerId: 1,
+        productId: 1
       }
     }
   },
