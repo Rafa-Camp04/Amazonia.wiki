@@ -27,7 +27,6 @@ Schema
 | ```id```        | integer      | not null, primary key     |
 | ```name```      | string       | not null, indexed         |
 | ```price```     | decimal      | not null, indexed         |
-| ```quantity```  | integer      | not null                  |
 | ``description`` | text         | not null                  |
 | ```seller_id``` | id           | not null, indexed, unique |
 | ```created_at```| datetime     | not null                  |
@@ -68,10 +67,14 @@ Schema
 |-------------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
 | ```customer_id``` | string    | indexed, unique       |
+| ```product_id```  | string    | indexed, unique       |
+| ```quantity```    | integer   | not null              |
 | ```created_at```  | datetime  | not null              |
 | ```updated_at```  | datetime  | not null              |
 
 * ```customer_id``` references ```users```
+* ```product_id``` references ```products```
+* index on ```customer_id, unique: true```
 * index on ```customer_id, unique: true```
 * ```has_many :products```
 * ```belongs_to :customer```
