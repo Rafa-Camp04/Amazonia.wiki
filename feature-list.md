@@ -21,5 +21,6 @@ Amazonia, an Amazon clone, is an online store where users can post items for sal
 
 ### 6. Search (2 days)
 * Lets users quickly find products using keywords.
+* Implement categories and filters.
 
 ### 7. Production README (0.5 days)
