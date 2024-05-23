@@ -3,12 +3,12 @@ Feature List
 
 Amazonia, an Amazon clone, is an online store where users can post items for sale or search for items they intend to buy.
 
-### 1.Hosting
+### 1. Hosting
 
 ### 2. User Authentication (2 days)
 * Implement user authentication to allow users to sign up and log in.
 
-### 3.Product Listings (3 days).
+### 3. Product Listings (3 days).
 * It displays product details like name, price, image, and description.
 
 ### 4. Shopping Cart (2 days)
