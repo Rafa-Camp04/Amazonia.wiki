@@ -28,18 +28,15 @@ Schema
 | ```name```      | string       | not null, indexed         |
 | ```price```     | decimal      | not null, indexed         |
 | ```quantity```  | integer      | not null                  |
-| ```image_url``` | varchar(max) | not null                  |
+| ``description`` | text         | not null                  |
 | ```seller_id``` | id           | not null, indexed, unique |
-| ```cart_id```   | integer      | not null, indexed, unique |
 | ```created_at```| datetime     | not null                  |
 | ```updated_at```| datetime     | not null                  |
 
 * ```seller_id``` references ```users```
-* ```cart_id``` references ```cart```
 * index on ```[name, price]```
 * index on ```price, unique: true```
 * ```belongs_to :seller```
-* ```belongs_to :cart```
 * ```has_many :reviews```
 
 ```reviews```
@@ -52,7 +49,7 @@ Schema
 | ```body```       | text      | not null                  |
 | ```rating```     | integer   | not null, indexed         |
 | ```product_id``` | integer   | not null, indexed, unique |
-| ```buyer_id```   | integer   | not null, indexed, unique |
+| ```user_id```    | integer   | not null, indexed, unique |
 | ```created_at``` | datetime  | not null                  |
 | ```updated_at``` | datetime  | not null                  |
 
@@ -64,7 +61,7 @@ Schema
 * ```belongs_to :product```
 * ```belongs_to :buyer```
 
-```cart```
+```cart_items```
 ------------
 
 | column name       | data type | details               |
