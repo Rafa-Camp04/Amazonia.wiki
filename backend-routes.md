@@ -19,12 +19,8 @@ API Endpoints
 ### `products`
 + `GET /api/products` - displays all products 
 + `GET /api/products/:id` - loads a specific product
-+ `POST /api/products` - posts a new product to sell
-+ `PATCH /api/products/:id` - edit a product post
-+ `DELETE /api/products/:id` - deletes a product post
 
 ### `reviews`
-+ `GET /api/reviews/:id` - loads a specific review
 + `POST /api/review` - create a new review
 + `PATCH /api/review/:id` - edit a review
 + `DELETE /api/review/:id` - deletes a review
