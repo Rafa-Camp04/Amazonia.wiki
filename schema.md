@@ -28,7 +28,6 @@ Schema
 | ```name```      | string       | not null, indexed         |
 | ```price```     | decimal      | not null, indexed         |
 | ``description`` | text         | not null                  |
-| ```seller_id``` | id           | not null, indexed, unique |
 | ```created_at```| datetime     | not null                  |
 | ```updated_at```| datetime     | not null                  |
 
