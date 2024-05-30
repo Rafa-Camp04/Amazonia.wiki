@@ -31,7 +31,6 @@ Schema
 | ```created_at```| datetime     | not null                  |
 | ```updated_at```| datetime     | not null                  |
 
-* ```seller_id``` references ```users```
 * index on ```[name, price]```
 * index on ```price, unique: true```
 * ```belongs_to :seller```
