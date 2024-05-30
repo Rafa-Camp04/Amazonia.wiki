@@ -32,8 +32,6 @@ Schema
 | ```updated_at```| datetime     | not null                  |
 
 * index on ```[name, price]```
-* index on ```price, unique: true```
-* ```belongs_to :seller```
 * ```has_many :reviews```
 
 ```reviews```
