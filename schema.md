@@ -50,11 +50,11 @@ Schema
 
 
 * ```product_id``` references ```products```
-* ```buyer_id``` references ```users```
+* ```user_id``` references ```users```
 * index on ```[product_id, user_id], unique: true```
 * index on ```[title, rating]```
 * ```belongs_to :product```
-* ```belongs_to :buyer```
+* ```belongs_to :user```
 
 ```cart_items```
 ------------
