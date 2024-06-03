@@ -15,7 +15,6 @@ Schema
 
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
-* ```has_many :products```
 * ```has_many :products_reviewed```
 * ```has_many :cart_items```
 
