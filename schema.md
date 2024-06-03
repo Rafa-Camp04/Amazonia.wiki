@@ -73,6 +73,6 @@ Schema
 * index on ```customer_id, unique: true```
 * index on ```customer_id, unique: true```
 * ```has_many :products```
-* ```belongs_to :customer```
+* ```has_one :customer```
 
 
